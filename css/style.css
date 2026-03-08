@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1c4b4f 0%, #2f6f73 50%, #5fa3a8 100%);
+}
+
+.container {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 200;
+}
+
+.container .boxarea .boxwrapper {
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.container .boxarea {
+    height: 350px;
+    width: 500px;
+    background-color: rgb(16, 36, 41);
+    margin-top: 15px;
+}
+
+
+.container .boxarea .email {
+    display: flex;
+    padding-top: 55px;
+}
+
+.boxarea .email .mailicone {
+    padding: 15px;
+    background-color: rgb(232, 232, 232);
+    color: rgb(82, 82, 82);
+}
+
+.boxarea .email .emailwrapper {
+    width: 400px;
+    padding: 17px;
+    border: none;
+    background-color: rgb(204, 204, 204);
+    outline: none;
+}
+
+.boxarea .email .emailwrapper::placeholder {
+    font-size: 15px;
+}
+
+/* ___________ */
+
+.container .boxarea .password {
+    display: flex;
+    margin-top: 15px;
+}
+
+.container .boxarea .password .passicone {
+    padding: 15px;
+    background-color: rgb(232, 232, 232);
+    color: rgb(82, 82, 82);
+}
+
+.container .boxarea .password .passwrapper {
+    width: 400px;
+    padding: 17px;
+    border: none;
+    background-color: rgb(204, 204, 204);
+    outline: none;
+}
+
+.container .boxarea .password .passwrapper::placeholder {
+    font-size: 15px;
+}
+
+/* ___________ */
+
+.container .boxarea .textwrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+.checkbox {
+    display: flex;
+    gap: 8px;
+}
+
+h5 {
+    color: rgb(163, 169, 173);
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.boxwrapper .loginbtn {
+    width: 100%;
+    padding: 15px 0;
+    border: none;
+    margin-top: 25px;
+    background-color: rgb(72, 126, 135);
+    color: rgb(202, 247, 250);
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.container .regbtn {
+    width: 90%;
+    padding: 15px 0;
+    border: none;
+    margin-top: 25px;
+    background-color: rgb(15, 34, 38);
+    color: rgb(215, 222, 222);
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: "Nunito", sans-serif;
+}
